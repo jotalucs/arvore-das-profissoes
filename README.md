@@ -6,4 +6,4 @@ A pesquisa complementar analisa como três profissões da árvore mudaram nos ú
 
 ![Árvore das Profissões com três gerações da família](./arvore.png)
 
-**[Acessar pesquisa completa sobre as três profissões](https://github.com/jotalucs/pesquisa-das-arvore-das-profiss-es/blob/main/pesquisa.md)**
+**[Acessar pesquisa completa sobre as três profissões](https://github.com/jotalucs/pesquisa-da-arvore-das-profissoes/blob/main/pesquisa.md)**
